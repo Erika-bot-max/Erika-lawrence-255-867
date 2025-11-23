@@ -1,0 +1,169 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: unset;
+}
+header{
+    background-color: aquamarine;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 0%;
+}
+.title_searchbar,
+.cart_user_acount{
+    margin-left: 15%;
+}
+.title_searchbar ul{
+    list-style: none;
+    font-family: 'Inter';
+    font-weight: 700;
+    white-space: nowrap;
+}
+.title_searchbar form{
+    position: relative;
+    align-items: center;
+    display: flex;
+    margin-left: 45;
+}
+.title_searchbar input{
+    border-radius: 15px;
+    width: 15em;
+}
+.title_searchbar button{
+    font-size: 5rem;
+    position: absolute;
+    right: 0;
+    border: unset;
+}
+.center-items {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.cart_user_acount{
+    margin-right: 10%;
+}
+.cart_user_acount ul{
+    list-style-type: none;
+    font-family: 'inter';
+    font-style: normal;
+    margin-left: -15%;
+    font-weight: 600;
+}
+.fa-user-plus{
+font-size: 3em;
+}
+.main_main{
+    display: flex;
+    padding: 2%;
+    height: 30%;
+}
+.main_menu ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    align-items: center;
+    margin: 0%;
+    background-color: black;
+    padding: 0%;
+    width: 100;
+}
+a{
+    color: unset;
+}
+.main_main a{
+    list-style: none;
+    font-family: 'inter';
+    font-weight: 700;
+    font-style: normal;
+    text-decoration: none;
+}
+.home-sciencehistory1-container ul{
+    font-family: 'inter';
+    padding: 20px;
+    list-style: none;
+    background-color: unset;
+    font-weight: 600;
+    font-style: normal;
+    align-content: center;
+}
+.home-sciencehistory2-container{
+    font-family: 'inter';
+    text-align: center;
+    font-style: normal;
+    font-weight: 600;
+}
+button{
+    border-radius: 60%;
+    display: flexbox;
+    padding: 2%;
+    justify-content: space-between;
+    font-size: large;
+}
+.payment{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    background-color: aquamarine;
+}
+.down_footer ul{
+    list-style: none;
+    color: white;
+    background-color: aquamarine;
+}
+.footer{
+    background-color: rgb(113, 255, 208);
+    position: relative;
+    margin-top:0%
+}
+.phone_contact{
+    text-align: right;
+    position: relative;
+    color: white;
+    background-color: aquamarine;
+}
+.payment label{
+    text-align: center;
+}
+.end_menu{
+    border-radius: 70%;
+    display: flexbox;
+    padding: 3%;
+    justify-content: space-between;
+    font-size: large;
+    color: white;
+    text-decoration-line: none;
+    width: 20vw;
+    border: unset;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.end_menu .btn1,.btn3{
+    background-color: rgb(3, 223, 3);
+    color: white;
+    text-decoration-line: none;
+    border-color:rgb(3, 223, 3) ;
+    
+}
+.end_menu .btn4,.btn6{
+    background-color: rgb(6, 248, 248);
+    color: white;
+    text-decoration-line: none;
+    border-color:rgb(6, 248, 248) ;
+}
+.end_menu .btn2{
+    background-color: rgb(255, 17, 156);
+    color: white;
+    text-decoration-line: none;
+    border-color:rgb(255, 17, 156) ;
+}
+.end_menu .btn5{
+    background-color: rgb(81, 6, 151);
+    color: white;
+    text-decoration-line: none;
+    border-color:rgb(81, 6, 151) ;
+}
+
